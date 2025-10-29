@@ -1,0 +1,25 @@
+/* Basic layout */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Arial, sans-serif; padding: 20px; background: #f7f7f7; }
+#house { display: grid; gap: 12px; max-width: 700px; margin: auto; }
+.room { padding: 16px; border: 1px solid #ddd; border-radius: 8px; }
+
+/* 1. Type Selector */
+h2 { color: blue; }
+
+/* 2. Class Selector */
+.bedroom { background-color: lightblue; }
+
+/* 3. ID Selector */
+#kitchen h2 { color: orange; }
+
+/* 4. Child Selector */
+#house > .room { background-color: lightgray; }
+
+/* 5. Adjacent Sibling Selector */
+.living + .room { background-color: lightgreen; }
+
+/* 6. General Sibling Selector */
+#kitchen ~ .room { background-color: lightpink; }
+
+
